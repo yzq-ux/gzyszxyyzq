@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "楷体", "微软雅黑", sans-serif;
+    background-color: #fef7fb;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+td {
+    padding: 8px;
+    color: #333;
+}
+h3 {
+    color: #d63384;
+    font-size: 20px;
+}
+.yyy {
+    background-color: #f8c8dc;
+    padding: 15px 0;
+    margin: 10px;
+    border: 2px solid pink;
+    border-radius: 8px;
+}
+.yyy ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.yyy a {
+    text-decoration: none;
+    color: #d63384;
+    font-size: 18px;
+    font-weight: bold;
+}
+.yyy a:hover {
+    color: #ff69b4;
+    text-decoration: underline;
+}
+.yzq1 {
+    width: 99%;
+    height: 110px;
+    border-width: 2px;
+    border-color: pink;
+    margin: 5px;
+    border-style: solid;
+    background-size: cover; 
+    background-position: center;
+    position: relative;
+}
+.h1 {
+    text-align: center;
+    font-size: 40px;
+    font-family: "楷体";
+    color: red;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-shadow: 2px 2px 4px #fff; 
+}
+
+.content-row {
+    width: 98%;
+    margin: 10px auto;
+    overflow: hidden;
+}
+
+.yzq2 {
+    width: 48%; 
+    height: 360px;
+    border-width: 2px;
+    border-color: pink;
+    margin: 5px;
+    border-style: solid;
+    float: left;
+    background-size: cover;
+    background-position: center;
+    padding: 10px;
+}
+.submit-btn {
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    padding: 6px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+.reset-btn {
+    background-color: #f8c8dc;
+    color: #d63384;
+    border: 1px solid pink;
+    padding: 6px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.submit-btn:hover {
+    background-color: #ff1493;
+}
+.reset-btn:hover {
+    background-color: #fad1e8;
+}
+input[type="text"], input[type="password"], textarea {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid pink;
+    border-radius: 3px;
+    outline: none;
+}
+input[type="text"]:focus, input[type="password"]:focus, textarea:focus {
+    border-color: #ff69b4;
+    box-shadow: 0 0 5px #f8c8dc;
+}
+
+.yzq3 {
+    width: 50%;
+    height: 360px; 
+    border-width: 2px;
+    border-color: pink;
+    margin: 5px;
+    border-style: solid;
+    float: right;
+    background-size: cover;
+    background-position: center;
+    padding: 10px;
+}
+
+
+.yzq4 {
+    width: 48%;
+    height: 190px;
+    border-width: 2px;
+    border-color: pink;
+    margin: 5px;
+    border-style: solid;
+    float: left;
+    background-size: cover;
+    background-position: center;
+}
+.note-list {
+    list-style: disc;
+    margin-left: 20px;
+    line-height: 1.8;
+    color: #333;
+}
+.note-list li {
+    margin: 5px 0;
+}
+.yzq5{
+    width: 50%;
+    height: 190px;
+    border-width: 2px;
+    border-color: pink;
+    margin: 5px;
+    border-style: solid;
+    float: right;
+    background-size: cover;
+    padding: 10px;
+}
